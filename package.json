@@ -1,0 +1,13 @@
+{
+  "name": "chrono-watch-store",
+  "version": "1.0.0",
+  "description": "Premium wristwatch landing page with order management for Bangladesh",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
